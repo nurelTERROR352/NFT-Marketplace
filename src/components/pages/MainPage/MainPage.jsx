@@ -1,6 +1,10 @@
+import Trending from "./Trending/Trending"
+
 const MainPage = () => {
   return (
-    <div>MainPage</div>
+    <div className="MAINPAGE">
+      <Trending/>
+    </div>
   )
 }
 
